@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: start;
+    gap: 20px;
+       
+}
+
+.list-items{    
+    padding: 50px;
+    border: 2px solid grey;
+    border-radius:3px ;
+    background-color: yellow;
+    box-sizing: border-box;
+    list-style-type: none;
+
+
+}

@@ -1,0 +1,27 @@
+.login-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+input{
+    height: 30px;
+    width: 250px;
+    border-radius: 2px;
+}
+button{
+    height: 35px;
+    width: 190px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    border-radius: 3px;
+    border: none;
+}
+p{
+    text-align: start;
+}
+.error-msg{
+    color:red;
+}
